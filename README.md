@@ -145,6 +145,8 @@ Rodolfo Melogli (@BusinessBloomer) writes:
 > https://fantatools.com/en/
 
 
+ParlayAPI maintains a [Python converter for the Serie A 2024/25 JSON](https://github.com/JacobiusMakes/parlayapi-arb-scanner/blob/93bd60731555ad5491ac0116dc3676269bcb7822/examples/serie-a/build_scores.py). The accompanying [matchday explorer](https://jacobiusmakes.github.io/parlayapi-notebooks/serie-a-draws/) filters all 380 fixtures and preserves missing full-time scores in its SQLite download.
+
 ## License
 
 The football.json schema, data and scripts are dedicated to the public domain. Use as you please with no restrictions whatsoever.
